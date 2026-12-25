@@ -1,6 +1,6 @@
 # ScholarFuzzy
 
-Sistem fuzzy untuk mengukur kelayakan penerima beasiswa dengan logika fuzzy. Sistem mengolah **4 parameter input** menjadi **1 skor kelayakan (0–100)** dengan metode inferensi Mamdani dan Sugeno.
+Sistem fuzzy untuk mengukur kelayakan penerima beasiswa dengan mengolah 4 parameter input menjadi 1 skor kelayakan (0–100) dengan metode inferensi Mamdani dan Sugeno.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/holasumi/ScholarFuzzy/blob/main/ScholarFuzzy.ipynb)
 
