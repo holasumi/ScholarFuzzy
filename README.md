@@ -16,6 +16,12 @@ Sistem fuzzy untuk mengukur kelayakan penerima beasiswa dengan logika fuzzy. Sis
 
 Setiap variabel memiliki tiga himpunan fuzzy: rendah, sedang, dan tinggi.
 
+## Diagram alir
+
+<p align="center">
+  <img src="img/flowchart.png" alt="Diagram alir sistem ScholarFuzzy" width="350">
+</p>
+
 ## Cara kerja
 
 1. **Fuzzifikasi** dengan fungsi keanggotaan segitiga dan trapesium.
