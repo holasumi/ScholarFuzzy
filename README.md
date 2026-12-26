@@ -12,7 +12,7 @@ Sistem fuzzy untuk mengukur kelayakan penerima beasiswa dengan mengolah 4 parame
 | Input 2 | Penghasilan orang tua (juta rupiah/bulan) | 0–15 |
 | Input 3 | Skor motivasi tertulis | 0–100 |
 | Input 4 | Skor literasi finansial | 0–100 |
-| **Output** | **Skor kelayakan** (layak jika ≥ 60) | **0–100** |
+| Output | Skor kelayakan (layak jika ≥ 60) | 0–100 |
 
 Setiap variabel memiliki tiga himpunan fuzzy: rendah, sedang, dan tinggi.
 
@@ -31,8 +31,8 @@ Setiap variabel memiliki tiga himpunan fuzzy: rendah, sedang, dan tinggi.
 
 ## Cara menjalankan
 
-1. Klik tombol **Open in Colab** di atas.
-2. Pilih **Runtime → Run all**. Dataset diunduh otomatis.
+1. Klik tombol Open in Colab di atas.
+2. Pilih Runtime → Run all. Dataset diunduh otomatis.
 3. Isi data pemohon pada bagian 8 untuk mengecek kelayakan.
 
 Pustaka yang dipakai: NumPy, pandas, dan Matplotlib.
