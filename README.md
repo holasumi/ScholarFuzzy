@@ -33,6 +33,6 @@ Setiap variabel memiliki tiga himpunan fuzzy: rendah, sedang, dan tinggi.
 
 1. Klik tombol Open in Colab di atas.
 2. Pilih Runtime → Run all. Dataset diunduh otomatis.
-3. Isi data pemohon pada bagian 8 untuk mengecek kelayakan.
+3. Isi data pemohon pada bagian 10 untuk mengecek kelayakan.
 
 Pustaka yang dipakai: NumPy, pandas, dan Matplotlib.
