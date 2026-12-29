@@ -4,7 +4,7 @@
 
 **Sistem keputusan kelayakan penerima beasiswa berbasis logika fuzzy dengan model Mamdani dan Sugeno**
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/holasumi/ScholarFuzzy/blob/main/ScholarFuzzy.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1GBS9Gou5kAz6uj7LaD1tXS2KvoerlUEm)
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
 
