@@ -31,7 +31,7 @@ ScholarFuzzy mengolah 4 data pemohon beasiswa menjadi satu **Nilai Kelayakan (NK
 ## Flowchart
 
 <p align="center">
-  <img src="img/flowchart.png" alt="Flowchart sistem ScholarFuzzy" width="480">
+  <img src="img/flowchart.png" alt="Flowchart sistem ScholarFuzzy" width="360">
 </p>
 
 ## Dataset
