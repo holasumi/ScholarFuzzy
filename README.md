@@ -44,7 +44,13 @@ Dataset berisi 2.000 pemohon: 538 berlabel Layak dan 1.462 berlabel Tidak Layak.
 
 ## Cara kerja
 
-Contoh di bagian ini memakai satu pemohon dengan IPK 3,4, penghasilan orang tua 3 juta, motivasi 80, dan literasi finansial 65.
+Contoh di bagian ini memakai tiga pemohon. Ketiganya dihitung di setiap tahapan pada notebook.
+
+| | IPK | Penghasilan orang tua | Motivasi | Literasi finansial |
+|---|:---:|:---:|:---:|:---:|
+| Kasus 1 | 3,4 | 3 juta | 80 | 65 |
+| Kasus 2 | 2,8 | 6 juta | 70 | 50 |
+| Kasus 3 | 3,25 | 3,25 juta | 67,5 | 50 |
 
 ### 1. Fuzzifikasi
 
@@ -72,32 +78,45 @@ Empat input dengan tiga nilai linguistik menghasilkan 3 × 3 × 3 × 3 = **81 at
 - **AND = minimum:** derajat sebuah aturan adalah nilai terkecil dari keempat inputnya.
 - **OR = maksimum:** jika beberapa aturan menghasilkan NK yang sama, diambil derajat yang terbesar.
 
+Gambar di bawah menunjukkan kombinasi nilai linguistik pada Kasus 1.
+
 <p align="center">
-  <img src="img/contoh-inferensi.png" alt="Kombinasi nilai linguistik pemohon contoh pada tahap inferensi" width="820">
+  <img src="img/contoh-inferensi.png" alt="Kombinasi nilai linguistik Kasus 1 pada tahap inferensi" width="820">
 </p>
 
-Hasil inferensi pemohon contoh: NK rendah 0,00, NK sedang 0,20, dan NK tinggi 0,60.
+Hasil inferensi:
+
+| | NK rendah | NK sedang | NK tinggi |
+|---|:---:|:---:|:---:|
+| Kasus 1 | 0,00 | 0,20 | 0,60 |
+| Kasus 2 | 0,50 | 0,40 | 0,00 |
+| Kasus 3 | 0,50 | 0,50 | 0,50 |
 
 ### 4. Defuzzifikasi
 
 **Mamdani** memotong grafik NK (clipping), menggabungkannya (agregasi), lalu menghitung centroid dengan 10 titik sampel.
 
 <p align="center">
-  <img src="img/defuzzifikasi-mamdani.png" alt="Clipping, agregasi, dan centroid model Mamdani" width="820">
+  <img src="img/defuzzifikasi-mamdani-kasus-1.png" alt="Clipping, agregasi, dan centroid model Mamdani, Kasus 1" width="820">
+  <img src="img/defuzzifikasi-mamdani-kasus-2.png" alt="Clipping, agregasi, dan centroid model Mamdani, Kasus 2" width="820">
+  <img src="img/defuzzifikasi-mamdani-kasus-3.png" alt="Clipping, agregasi, dan centroid model Mamdani, Kasus 3" width="820">
 </p>
 
 **Sugeno** orde nol memakai satu angka tetap (singleton) untuk setiap NK, yaitu 25, 50, dan 75, lalu menghitung weighted average.
 
 <p align="center">
-  <img src="img/defuzzifikasi-sugeno.png" alt="Singleton setiap NK pada model Sugeno" width="520">
+  <img src="img/defuzzifikasi-sugeno-kasus-1.png" alt="Singleton setiap NK pada model Sugeno, Kasus 1" width="520">
+  <img src="img/defuzzifikasi-sugeno-kasus-2.png" alt="Singleton setiap NK pada model Sugeno, Kasus 2" width="520">
+  <img src="img/defuzzifikasi-sugeno-kasus-3.png" alt="Singleton setiap NK pada model Sugeno, Kasus 3" width="520">
 </p>
 
 ### 5. Keputusan
 
-| Model | Nilai Kelayakan | Keputusan |
-|---|:---:|:---:|
-| Mamdani | 74,12 | LAYAK |
-| Sugeno | 68,75 | LAYAK |
+| | NK Mamdani | NK Sugeno | Keputusan |
+|---|:---:|:---:|:---:|
+| Kasus 1 | 74,12 | 68,75 | LAYAK |
+| Kasus 2 | 35,86 | 36,11 | TIDAK LAYAK |
+| Kasus 3 | 55,00 | 50,00 | TIDAK LAYAK |
 
 ## Hasil pengujian
 
